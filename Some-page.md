@@ -1,2 +1,3 @@
 # Some title
 
+[Home](Home)
